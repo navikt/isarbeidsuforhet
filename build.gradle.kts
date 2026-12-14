@@ -4,7 +4,7 @@ group = "no.nav.syfo"
 version = "0.0.1"
 
 val CONFLUENT = "8.4.0"
-val FLYWAY = "13.13.0"
+val FLYWAY = "13.14.0"
 val HIKARI = "7.1.0"
 val POSTGRES = "42.7.15"
 val POSTGRES_EMBEDDED = "2.2.3"
@@ -17,7 +17,7 @@ val JACKSON_DATATYPE = "2.23.0"
 val JACKSON_DATABIND = "3.3.0"
 val KTOR = "3.6.2"
 val MOCKK = "1.14.13"
-val NIMBUS_JOSE_JWT = "10.11"
+val NIMBUS_JOSE_JWT = "10.11.1"
 val ISYFO_BACKEND_COMMON = "1.3.2"
 
 plugins {
