@@ -14,7 +14,7 @@ data class VurderingPdfDTO private constructor(
     val documentComponents: List<DocumentComponent>,
 ) {
     companion object {
-        private val formatter = DateTimeFormatter.ofPattern("dd. MMMM yyyy", Locale("no", "NO"))
+        private val formatter = DateTimeFormatter.ofPattern("dd. MMMM yyyy", Locale.of("no", "NO"))
 
         fun create(
             mottakerNavn: String,

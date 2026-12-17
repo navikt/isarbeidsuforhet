@@ -98,7 +98,10 @@ dependencies {
 }
 
 kotlin {
-    jvmToolchain(21)
+    jvmToolchain(25)
+    compilerOptions {
+        freeCompilerArgs.add("-Xconsistent-data-class-copy-visibility")
+    }
 }
 
 tasks {
@@ -106,7 +109,7 @@ tasks {
         manifest.attributes["Main-Class"] = "no.nav.syfo.AppKt"
     }
 
-    create("printVersion") {
+    register("printVersion") {
         doLast {
             println(project.version)
         }
