@@ -21,7 +21,7 @@ Se "§ 8-4 Medisinske vilkår" på Navet for mer informasjon.
 
 #### Requirements
 
-* JDK 21
+* JDK 25
 
 ### Build
 
